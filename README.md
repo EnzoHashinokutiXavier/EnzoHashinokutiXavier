@@ -1,45 +1,12 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=119&color=0033ff&text=%20%20&reversal=false&descAlign=53&section=header"/>
 
-<div align="center">
-  <samp>
-    <b>
-      ソフトウェアエンジニア
-    </b>
-      <br>
-      Hi there! I'm Enzo Hashinokuti Xavier
-      <br>
-  </samp>
-</div>
-
-
-      
-<div align="center">
-  <img src="https://img.shields.io/badge/HXplayer☆-black" />
-</div>
-
-<div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&pause=1000&center=true&vCenter=true&width=435&lines=Be+Welcome+!;I'm+a+Software+Engineering+student;I'm+from+Brazil;I'm+also+an+artist+and+a+fighter" alt="Typing SVG" /></a>
-</div>
 
 <div align="center">
   <img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="150"/>
-  
-  [![My Skills](https://skillicons.dev/icons?i=python,js)](https://skillicons.dev)
+
+   [![My Skills](https://skillicons.dev/icons?i=python,postgres,aws&perline=7)](https://skillicons.dev)
+
 </div>
-
-<br>
-
-<details align="center">  
-  <summary>
-      <samp>
-        <b>More</b>
-      </samp>
-  </summary>
-  
-  <br>
-  </div>
-
-[![My Skills](https://skillicons.dev/icons?i=c,cpp,java,js,html,css,python,flask,fastapi,sqlite,postgres,git,github,aws&perline=7)](https://skillicons.dev)
 
 <br>
 
@@ -54,27 +21,8 @@
   <br>
   <br>
 
-  [![Instagram](https://img.shields.io/badge/Instagram-2e3440?style=for-the-badge&logo=instagram&logoColor=fff)](https://www.instagram.com/enzo_hashinokuti/)
   [![WhatsApp](https://img.shields.io/badge/WhatsApp-2e3440?style=for-the-badge&logo=whatsapp&logoColor=fff)](https://wa.me/5567998462558)
   [![Linkedin](https://img.shields.io/badge/LinkedIn-2e3440?style=for-the-badge&logo=linkedin&logoColor=fff)](https://www.linkedin.com/in/enzo-hashinokuti-xavier-33a267365/?originalSubdomain=br)
   
 </div>
 
-<div align="center">
-
-<p align="center">
-      <samp>
-        ⊹ <a href="https://enzo-hashinokuti.carrd.co/">Carrd.co</a> ⊹
-      </samp>
-  </p>
-
-</div>
-
-##
-
-</details>
-
-<br>
-<br>
-
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&height=119&color=0033ff&text=%20%20&reversal=false&descAlign=53&section=footer"/>
